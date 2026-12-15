@@ -41,8 +41,19 @@
 <h2>6. Çocuklar</h2>
 <p>Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamayız.</p>
 
-<h2>7. Verilerin saklanması ve silinmesi</h2>
-<p>Analitik verileri Google'ın Firebase'deki saklama süreleri boyunca tutulur. Verilerinizin silinmesini isterseniz aşağıdaki adrese yazabilirsiniz. Cihazınızdaki oyun verilerini uygulamayı silerek kaldırabilirsiniz.</p>
+<h2 id="veri-silme">7. Verilerin saklanması ve silinmesi (veri silme talebi)</h2>
+<p>Kule Yolu (Bozkır Studio) iki tür veri işler. Her biri için silme yolu şöyledir.</p>
+<ul>
+<li><strong>Cihazınızdaki oyun verileri</strong> (kat ilerlemesi, altın, ayarlar): Yalnızca cihazınızda durur, bize ulaşmaz. Uygulamayı kaldırarak ya da Android Ayarlar &gt; Uygulamalar &gt; Kule Yolu &gt; Depolama &gt; Verileri sil yolunu izleyerek hemen silebilirsiniz.</li>
+<li><strong>Analitik verileri</strong> (Firebase Analytics: uygulama örneği kimliği, reklam kimliği, cihaz modeli, ülke, kat numarası gibi kullanım olayları): Google'ın Firebase hizmetinde, kullanıcı hesabına bağlı olmadan tutulur. Firebase'in veri saklama ayarına göre en fazla 14 ay saklanır, sonra otomatik silinir.</li>
+</ul>
+<p><strong>Silme talebi nasıl yapılır:</strong></p>
+<ol>
+<li>Bozkır Studio'ya <a href="mailto:bozkirstudio.destek@gmail.com">bozkirstudio.destek@gmail.com</a> adresinden, konuya "Kule Yolu veri silme talebi" yazarak e-posta gönderin.</li>
+<li>Analitik verilerinizi ilgili olduğunuz cihazla eşleştirebilmemiz için e-postaya, cihazın Android reklam kimliğini (Ayarlar &gt; Google &gt; Reklamlar) ekleyin. Reklam kimliğini sıfırladıysanız ya da paylaşmak istemezseniz, uygulama örneği kimliğiyle eşleştirme yapılamayabilir; bu durumda veriler yukarıdaki saklama süresi sonunda kendiliğinden silinir.</li>
+<li>Talebiniz, makul bir sürede ve en geç 30 gün içinde işleme alınır ve size e-postayla yanıt verilir. Silinen veri: o kimliğe ait analitik olayları. Saklanan veri: yok (yukarıdaki saklama süresi dışında ek saklama yapılmaz).</li>
+</ol>
+<p>Android ayarlarından reklam kimliğinizi silerek ya da kişiselleştirmeyi kapatarak verilerin yeni toplanmasını da durdurabilirsiniz.</p>
 
 <h2>8. Değişiklikler</h2>
 <p>Bu politika güncellenirse yeni tarih bu sayfada yayınlanır.</p>
